@@ -12,3 +12,15 @@ for the 5v and 3v ccompatiblity i made an physical key so when someone makes an 
 
 # what i will do next:
 Finish the PCB!
+
+# devlog two:
+I fully finished the PCB! im really really proud of it. I felt like it was an big step in my engineering journey(or whatever you want to call it:sob:)
+<img width="518" height="292" alt="image" src="https://github.com/user-attachments/assets/45bf736b-dd9b-40d8-9f05-b4d8cfc26461" />
+its kinda like an actual motherboard
+<img width="321" height="395" alt="image" src="https://github.com/user-attachments/assets/d8449049-c3fb-4170-bc09-fc6ebc83aa3c" />
+there isnt alot of capacitators and stuff like that because the MCU boards are supposed to have the oscilator, caps, etc, just base stuff.
+<img width="173" height="104" alt="image" src="https://github.com/user-attachments/assets/fdad2d33-cd12-4d3f-b179-c09afe4913d1" />
+the 1x2s are the voltage selectors where when someone makes a board they can just make their male headers fit in their.
+
+# What i will do next:
+finish an case!
