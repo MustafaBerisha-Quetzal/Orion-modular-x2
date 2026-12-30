@@ -22,5 +22,5 @@ there isnt alot of capacitators and stuff like that because the MCU boards are s
 <img width="173" height="104" alt="image" src="https://github.com/user-attachments/assets/fdad2d33-cd12-4d3f-b179-c09afe4913d1" />
 the 1x2s are the voltage selectors where when someone makes a board they can just make their male headers fit in their.
 
-# What i will do next:
-finish an case!
+# Note:
+this is the last devlog!
