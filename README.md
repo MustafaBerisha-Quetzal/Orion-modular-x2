@@ -43,3 +43,7 @@ with already wired headers, swappable mcu and more.
 # Schematic:
 <img width="401" height="287" alt="image" src="https://github.com/user-attachments/assets/02332853-4435-403e-b676-ec2659d62b07" />
 
+
+
+# Firmware notice: 
+the user is resposible for their chip choice firmware, after following the guide put your firmware to your board then put it in the "Motherboard"
